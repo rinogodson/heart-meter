@@ -1,19 +1,22 @@
-# Bond-o-Meter
+# Heart-o-Meter
+
 This is a playful method that estimates the romantic compatibility between 2 individuals based on their names. This method is intended for entertainment and should not be taken as a serious measure of compatibility. It is kinda like FLAMES but more advanced. The algorithm used is [here](https://github.com/rinogodson/bond-o-meter/blob/master/Algorithm.md).
 
 [LIVE DEMO](https://bondometer.netlify.app)
 
 ## Usage
+
 Just type out the names of two lovers and click the candyful heart button. See the magic happens!!
 
 **TIP:** Turn up the volume to enjoy some ASMR vibes.
 
 ## Built with:
+
 ![ReactJS](https://img.shields.io/badge/ReactJS-%2300d1f7.svg?style=for-the-badge&logo=react&logoColor=black)
 
-
 ## Installation
-It is just ReactJS, import it to your system and run: ```npm run dev```
+
+It is just ReactJS, import it to your system and run: `npm run dev`
 
 ## Contributing
 
@@ -29,5 +32,6 @@ Don't forget to give the project a star! Thanks again!
 5. Open a Pull Request
 
 ### Credits:
+
 Used Github CoPilot for code suggestions.
 Used Figma for designing the UI.
