@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+@import "tailwindcss";
+
+@font-face {
+  font-family: "LED";
+  src: url("/LEDLIGHT.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-mono: "JetBrains Mono", monospace;
+  --font-serif: "Instrument Serif", serif;
+  --font-led: "LED", sans-serif;
+  --animate-calcbt: calcbt 1s infinite;
+
+  @keyframes calcbt {
+    0% {
+      font-size: 40px;
+    }
+    50% {
+      font-size: 35px;
+    }
+    100% {
+      font-size: 40px;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply flex h-screen items-center justify-center;
+    background: #1e2021;
+  }
+
+  * {
+    outline: none;
+  }
+}
